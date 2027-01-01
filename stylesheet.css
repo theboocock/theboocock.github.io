@@ -373,12 +373,13 @@ h2 {
   margin: 0;
   padding: 0 16px;
   list-style: none;
+  font-size: 12px;
 }
 
 .pub-list li {
   display: grid;
-  grid-template-columns: 44px minmax(0, 1fr);
-  padding: 6px 0;
+  grid-template-columns: 36px minmax(0, 1fr);
+  padding: 2px 0;
 }
 
 .pub-year {
